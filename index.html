@@ -254,7 +254,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
     <div class="kicker">Budeme se brát</div>
     <h1>Roman <span class="amp">&</span> Romča</h1>
     <div class="date">5. 6. 2027</div>
-    <div class="tag">dva z vesnice, jedna cesta · Stodola Habrovka</div>
+    <div class="tag">těšíme se, až to spolu oslavíme</div>
   </div>
   <svg class="hero-grass" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 90 V52 Q30 30 48 52 Q62 22 80 50 Q100 34 118 54 Q140 26 160 50 Q186 36 200 56 Q226 20 248 52 Q270 38 292 56 Q318 28 340 52 Q362 40 380 58 Q404 24 430 52 Q452 36 470 54 Q496 30 518 52 Q540 42 560 58 Q586 22 610 52 Q632 34 652 56 Q676 28 700 52 Q722 40 742 58 Q768 26 790 52 Q812 34 834 56 Q858 30 880 52 Q902 42 922 58 Q946 24 970 52 Q992 36 1012 56 Q1036 28 1060 52 Q1082 40 1102 58 Q1128 26 1150 52 Q1172 36 1200 54 V90Z" fill="#fbf6ec"/>
@@ -268,9 +268,9 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
 
 <main>
 <!-- ===== SCROLL PŘÍBĚH ===== -->
-<section class="story" id="cesta" aria-label="Animovaný příběh: Romča a Roman jdou každý ze své vesnice ke kostelu">
+<section class="story" id="cesta" aria-label="Animovaný příběh: Romča a Roman jdou každý svou cestou ke kostelu">
   <div class="stage" id="stage">
-    <div class="story-cap"><span class="k" id="capK">Naše cesta</span><h2 id="capT">Dva lidi. Dvě vesnice.</h2></div>
+    <div class="story-cap"><span class="k" id="capK">Naše cesta</span><h2 id="capT">Dva lidi. Jedna cesta.</h2></div>
     <svg id="scene" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMax meet" overflow="visible" aria-hidden="true">
       <defs>
         <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d4ea"/><stop offset=".7" stop-color="#e6f2f0"/><stop offset="1" stop-color="#fbf1d8"/></linearGradient>
@@ -370,12 +370,12 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
       <g transform="translate(200 345)">
         <rect x="-2" y="-4" width="4" height="30" fill="#7a5233"/>
         <rect x="-42" y="-26" width="84" height="24" rx="4" fill="#fffdf7" stroke="#7a5233" stroke-width="2"/>
-        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#d6483a">Romča</text>
+        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#d6483a">Kamenice</text>
       </g>
       <g transform="translate(800 345)">
         <rect x="-2" y="-4" width="4" height="30" fill="#7a5233"/>
         <rect x="-42" y="-26" width="84" height="24" rx="4" fill="#fffdf7" stroke="#7a5233" stroke-width="2"/>
-        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#4a6fb5">Roman</text>
+        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#4a6fb5">Velvary</text>
       </g>
 
       <!-- stromy a ploty u cest -->
@@ -829,7 +829,7 @@ function burst(x = innerWidth / 2, y = innerHeight / 2) {
   fit(); addEventListener('resize', fit);
 
   const caps = [
-    [0, 'Naše cesta', 'Dva lidi. Dvě vesnice.'],
+    [0, 'Naše cesta', 'Dva lidi. Jedna cesta.'],
     [.06, 'Scrolluj dál', 'Romča vyráží z jedné strany…'],
     [.26, 'Scrolluj dál', '…Roman z té druhé.'],
     [.46, 'Přes louky a kolem stodol', 'Každý svou cestičkou.'],
