@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#fbf6ec" />
+<title>Roman & Romča — 5. 6. 2027</title>
+<meta name="description" content="Svatební web Romana a Romči — 5. 6. 2027, Stodola Habrovka." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --cream:#fbf6ec;--paper:#fffdf7;--ink:#2f3a2c;--muted:#6b705f;--line:#e7dcc6;
+  --meadow:#7fa35b;--meadow-d:#4e6b37;--poppy:#d6483a;--poppy-s:#fbe3dc;
+  --corn:#4a6fb5;--corn-s:#e3ebf7;--wheat:#e6c372;--wheat-s:#f8eccb;--sage-s:#e7eedb;
+  --shadow:0 18px 40px #3a3a2014;--serif:"Cormorant Garamond",Georgia,serif;--hand:Caveat,cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--cream);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:radial-gradient(#d9ccb0 0.6px,transparent 0.7px);background-size:7px 7px}
+main,footer,nav,section{position:relative;z-index:1}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1040px,100% - 32px);margin:auto}
+.section{padding:72px 0}
+.head{text-align:center;margin-bottom:30px}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;color:var(--poppy);font-size:11px;font-weight:700}
+.head h2{margin:8px 0;font:600 clamp(38px,7vw,58px)/1 var(--serif);text-wrap:balance}
+.head p{color:var(--muted);margin:0;font-size:14px;line-height:1.55}
+.hand{font-family:var(--hand);font-weight:700}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+
+/* HERO */
+.hero{min-height:92vh;min-height:92svh;display:grid;align-items:end;overflow:hidden;background:#2b261d;position:relative}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.08);animation:kb 18s ease-out forwards;will-change:transform}
+@keyframes kb{to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#1c170f10 30%,#1c170fb0 82%)}
+#petals{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-copy{position:relative;z-index:3;text-align:center;color:#fff;padding:0 18px 120px;text-shadow:0 2px 18px #0004}
+.kicker{letter-spacing:.24em;text-transform:uppercase;font-size:12px;font-weight:700}
+.hero h1{margin:14px 0 6px;font:600 clamp(60px,13vw,118px)/.9 var(--serif)}
+.hero h1 .amp{font-family:var(--hand);font-weight:500;color:var(--wheat);font-size:.8em;margin:0 .08em}
+.hero .date{font:500 clamp(26px,5.5vw,38px)/1 var(--serif);letter-spacing:.08em}
+.hero .tag{font-family:var(--hand);font-size:clamp(22px,4.5vw,28px);margin-top:12px;opacity:.95}
+.hero-grass{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:90px;display:block}
+.scroll-hint{position:absolute;z-index:4;left:50%;bottom:22px;transform:translateX(-50%);color:var(--ink);font-family:var(--hand);font-size:20px;display:flex;flex-direction:column;align-items:center;gap:0}
+.scroll-hint i{display:block;width:2px;height:22px;background:var(--ink);border-radius:2px;animation:hint 1.6s ease-in-out infinite;transform-origin:top}
+@keyframes hint{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:40;display:flex;justify-content:center;gap:4px;padding:9px 12px;overflow:auto;scrollbar-width:none;
+  background:#fbf6ecdd;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;color:var(--muted);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:500;transition:background .2s,color .2s}
+.nav a:hover,.nav a.active{background:var(--sage-s);color:var(--meadow-d)}
+
+/* STORY */
+.story{height:560vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#bfe0f0 0%,#e3f1f3 45%,#9cbf74 46%)}
+#scene{position:absolute;inset:0;width:100%;height:100%;overflow:visible;display:block}
+.story-cap{position:absolute;z-index:5;left:0;right:0;top:66px;text-align:center;padding:0 18px;pointer-events:none}
+.story-cap .k{display:inline-block;background:#fffdf7e6;border:1px solid var(--line);color:var(--poppy);border-radius:999px;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.story-cap h2{margin:10px auto 0;max-width:640px;font:600 clamp(28px,5.4vw,46px)/1.08 var(--serif);color:var(--ink);text-shadow:0 1px 0 #fff8,0 0 24px #fff9;transition:opacity .35s,transform .35s;text-wrap:balance}
+.story-cap h2.swap{opacity:0;transform:translateY(8px)}
+.story-progress{position:absolute;z-index:5;left:50%;bottom:16px;transform:translateX(-50%);width:min(240px,60vw);height:5px;background:#fffdf799;border-radius:9px;overflow:hidden}
+.story-progress i{display:block;height:100%;width:0;background:var(--poppy);border-radius:9px}
+.cloud{animation:drift linear infinite}
+@keyframes drift{from{transform:translateX(-300px)}to{transform:translateX(1400px)}}
+.sunrays{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.leaf{transform-box:fill-box}
+#leafL{transform-origin:left center}#leafR{transform-origin:right center}
+#bell{transform-box:fill-box;transform-origin:50% 0}
+.married #bell{animation:ring .9s ease-in-out infinite}
+@keyframes ring{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}
+.fh{opacity:0;transform-box:fill-box;transform-origin:center}
+.married .fh{animation:floatH 3.2s ease-out infinite}
+.married .fh:nth-child(2){animation-delay:.6s}.married .fh:nth-child(3){animation-delay:1.2s}.married .fh:nth-child(4){animation-delay:1.8s}.married .fh:nth-child(5){animation-delay:2.4s}
+@keyframes floatH{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx,20px),-170px) scale(1.2)}}
+.windmill{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
+
+/* COUNTDOWN */
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px}
+.count{text-align:center;border-radius:18px;padding:22px 8px;border:1px solid var(--line);background:var(--poppy-s)}
+.count:nth-child(2){background:var(--wheat-s)}.count:nth-child(3){background:var(--sage-s)}.count:nth-child(4){background:var(--corn-s)}
+.count b{display:block;font:600 clamp(36px,6vw,56px)/.9 var(--serif);font-variant-numeric:tabular-nums}
+.count b.tick{animation:tick .45s ease}
+@keyframes tick{0%{transform:translateY(-6px);opacity:.3}100%{transform:none;opacity:1}}
+.count span{display:block;margin-top:8px;color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+
+.priority{margin-top:16px;padding:16px}
+.priority-title{text-align:center;margin:2px 0 14px}
+.priority-title b{display:block;font:600 30px var(--serif)}
+.priority-title span{color:var(--muted);font-size:12px}
+.priority-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.priority-card{position:relative;cursor:pointer;border:0;border-radius:18px;min-height:132px;padding:16px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 16px #3a3a2012;overflow:hidden}
+.priority-card:hover{transform:translateY(-3px) rotate(-.6deg);box-shadow:0 12px 26px #3a3a201f}
+.priority-card:nth-child(1){background:var(--poppy);color:#fff}
+.priority-card:nth-child(2){background:var(--wheat)}
+.priority-card:nth-child(3){background:var(--corn);color:#fff}
+.priority-card .ico{font-size:32px}
+.priority-card strong{margin-top:8px;font-size:16px}
+.priority-card small{margin-top:4px;font-size:11px;opacity:.82;text-align:center}
+
+/* LIVE / WEATHER */
+.live-card,.weather-card{display:flex;align-items:center;gap:16px;padding:20px}
+.live-card{background:linear-gradient(120deg,var(--poppy-s),var(--wheat-s))}
+.weather-card{background:linear-gradient(120deg,var(--corn-s),var(--sage-s))}
+.live-ico,.weather-ico{flex:0 0 58px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:28px;background:var(--paper);box-shadow:0 4px 12px #3a3a2012}
+.live-copy strong,.weather-copy strong{display:block;font:600 24px var(--serif)}
+.live-copy small,.weather-copy small{display:block;color:var(--muted);font-size:13px;line-height:1.5}
+.live-bar{height:7px;margin-top:10px;border-radius:9px;background:#ffffffb0;overflow:hidden}
+.live-bar i{display:block;height:100%;width:0;background:var(--poppy);transition:width .5s}
+.weather-tip{margin-top:8px;padding:8px 11px;border-radius:12px;background:#ffffffb8;color:var(--muted);font-size:12px}
+
+/* PROGRAM timeline */
+.program{position:relative;display:grid;gap:18px;padding:8px 0}
+.program:before,.program .fill{content:"";position:absolute;left:50%;top:0;width:4px;margin-left:-2px;border-radius:4px}
+.program:before{bottom:0;background:repeating-linear-gradient(var(--line) 0 10px,transparent 10px 18px)}
+.program .fill{height:var(--fill,0%);background:var(--meadow);transition:height .15s linear}
+.p{position:relative;width:calc(50% - 34px);padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+.p:nth-of-type(odd){justify-self:start}
+.p:nth-of-type(even){justify-self:end}
+.p:after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--paper);border:4px solid var(--meadow)}
+.p:nth-of-type(odd):after{right:-43px}.p:nth-of-type(even):after{left:-43px}
+.p .pi{grid-row:span 2;font-size:30px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--sage-s)}
+.p .t{font:700 13px Inter;color:var(--poppy);letter-spacing:.08em}
+.p strong{display:block;font:600 24px/1.1 var(--serif)}
+.p small{grid-column:2;color:var(--muted);font-size:13px}
+.p.current{outline:3px solid var(--wheat);transform:scale(1.03)}
+
+/* VENUE */
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.venue{padding:24px}
+.venue h3,.utility h3{margin:4px 0 8px;font:600 32px/1.05 var(--serif)}
+.venue p,.utility p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{cursor:pointer;border:0;border-radius:14px;padding:12px 16px;font-size:13px;font-weight:700;background:var(--poppy);color:#fff;box-shadow:0 5px 14px #3a3a2014;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn.wheat{background:var(--wheat);color:var(--ink)}
+.btn.meadow{background:var(--meadow-d)}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+
+.utilities{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.utility{text-align:left;cursor:pointer;min-height:160px;padding:18px;transition:transform .2s}
+.utility:hover{transform:translateY(-3px)}
+.utility:nth-child(1){background:var(--poppy-s)}.utility:nth-child(2){background:var(--wheat-s)}.utility:nth-child(3){background:var(--corn-s)}.utility:nth-child(4){background:var(--sage-s)}
+.utility .uico{font-size:28px;margin-bottom:10px}
+.utility h3{font-size:24px}
+
+.faq{display:grid;gap:10px}
+.faq details{padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--poppy);font-size:20px;line-height:1;transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+
+.divider{display:block;width:min(420px,80%);height:46px;margin:0 auto}
+
+.footer{text-align:center;color:var(--muted);padding:0 0 60px;font-size:13px}
+.footer svg{display:block;width:100%;height:120px}
+.footer b{display:block;margin:10px 0 4px;color:var(--ink);font:600 40px var(--serif)}
+
+/* dialogs */
+dialog{width:min(560px,100% - 28px);padding:0;border:0;border-radius:24px;background:transparent;color:var(--ink)}
+dialog::backdrop{background:#2a261c80;backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
+@keyframes pop{from{transform:scale(.94) translateY(10px);opacity:0}}
+.modal{max-height:88vh;overflow:auto;padding:22px;border-radius:24px;background:var(--paper);border:1px solid var(--line);box-shadow:0 30px 90px #1e140f40}
+.mh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mh h3{margin:0;font:600 32px var(--serif)}
+.x{width:38px;height:38px;border:0;border-radius:50%;background:var(--poppy-s);font-size:22px;cursor:pointer}
+.f{margin-top:12px}
+.f label{display:block;margin-bottom:5px;font-size:12px;font-weight:700}
+.f input,.f select,.f textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--meadow)}
+.f textarea{min-height:92px;resize:vertical}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.privacy{margin-top:10px;color:var(--muted);font-size:11px}
+.qrbox{text-align:center;padding:12px}
+.qrbox img{width:210px;max-width:80%;padding:8px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.account{margin-top:12px;padding:12px;border-radius:14px;background:var(--wheat-s)}
+.account b{font-size:17px}.account small{display:block;margin-top:3px;color:var(--muted)}
+.quiz-q{margin-top:11px;padding:14px;border-radius:16px;background:var(--sage-s)}
+.quiz-q>b{display:block;margin-bottom:8px;font-size:13px}
+.quiz-options{display:grid;gap:6px}
+.quiz-options button{text-align:left;cursor:pointer;border:0;border-radius:11px;padding:10px 11px;background:#fff;font-size:13px}
+.quiz-options button.chosen{background:var(--wheat)}
+.quiz-score{display:none;margin-top:13px;padding:15px;border-radius:16px;text-align:center;background:var(--poppy-s)}
+.quiz-score b{display:block;font:600 26px var(--serif)}
+.toast{position:fixed;z-index:200;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 16px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;transition:all .25s;box-shadow:0 8px 30px #0003}
+.toast.show{opacity:1;transform:translate(-50%)}
+#fx{position:fixed;inset:0;z-index:150;pointer-events:none}
+
+@media (max-width:760px){
+  .section{padding:56px 0}
+  .program:before,.program .fill{left:22px}
+  .p,.p:nth-of-type(even),.p:nth-of-type(odd){width:auto;justify-self:stretch;margin-left:48px}
+  .p:nth-of-type(odd):after,.p:nth-of-type(even):after{left:-34px;right:auto}
+  .grid2{grid-template-columns:1fr}
+  .utilities{grid-template-columns:1fr 1fr}
+  .nav{justify-content:flex-start}
+  .priority-card{min-height:112px}
+  .priority-card strong{font-size:13px}
+  .priority-card small{font-size:10px}
+}
+@media (max-width:480px){
+  .countdown{grid-template-columns:1fr 1fr}
+  .priority-grid{gap:8px}
+  .priority-card{padding:12px 5px;border-radius:16px}
+  .priority-card .ico{font-size:26px}
+  .utilities,.g2{grid-template-columns:1fr}
+  .live-card,.weather-card{align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- sdílené ilustrace -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="poppy" viewBox="-10 -10 20 20"><circle r="4.2" cx="-3.4" cy="-2" fill="#d6483a"/><circle r="4.2" cx="3.4" cy="-2" fill="#e05a45"/><circle r="4.2" cx="-2.6" cy="3" fill="#c93d30"/><circle r="4.2" cx="2.6" cy="3" fill="#d6483a"/><circle r="1.8" fill="#2c2620"/></symbol>
+    <symbol id="corn" viewBox="-10 -10 20 20"><g fill="#4a6fb5"><path d="M0 0 L-2 -8 L2 -8Z"/><path d="M0 0 L-2 -8 L2 -8Z" transform="rotate(60)"/><path d="M0 0 L-2 -8 L2 -8Z" transform="rotate(120)"/><path d="M0 0 L-2 -8 L2 -8Z" transform="rotate(180)"/><path d="M0 0 L-2 -8 L2 -8Z" transform="rotate(240)"/><path d="M0 0 L-2 -8 L2 -8Z" transform="rotate(300)"/></g><circle r="2" fill="#2d3f70"/></symbol>
+    <symbol id="daisy" viewBox="-10 -10 20 20"><g fill="#fff" stroke="#e9e2d2" stroke-width=".4"><ellipse ry="3.6" rx="1.6" cy="-4.6"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(45)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(90)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(135)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(180)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(225)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(270)"/><ellipse ry="3.6" rx="1.6" cy="-4.6" transform="rotate(315)"/></g><circle r="2.4" fill="#e6b23a"/></symbol>
+    <symbol id="wheat" viewBox="-10 -30 20 34"><path d="M0 4 V-26" stroke="#c9a24f" stroke-width="1.2"/><g fill="#e6c372"><ellipse cx="-2.4" cy="-8" rx="1.8" ry="3.4" transform="rotate(-25 -2.4 -8)"/><ellipse cx="2.4" cy="-11" rx="1.8" ry="3.4" transform="rotate(25 2.4 -11)"/><ellipse cx="-2.4" cy="-14" rx="1.8" ry="3.4" transform="rotate(-25 -2.4 -14)"/><ellipse cx="2.4" cy="-17" rx="1.8" ry="3.4" transform="rotate(25 2.4 -17)"/><ellipse cx="-2.4" cy="-20" rx="1.8" ry="3.4" transform="rotate(-25 -2.4 -20)"/><ellipse cx="0" cy="-25" rx="1.8" ry="3.4"/></g></symbol>
+    <symbol id="flowerrow" viewBox="0 0 420 46">
+      <path d="M0 40 Q105 30 210 40 T420 40" stroke="#7fa35b" stroke-width="1.5" fill="none"/>
+      <use href="#wheat" x="40" y="8" width="16" height="30"/><use href="#corn" x="78" y="20" width="16" height="16"/>
+      <use href="#daisy" x="118" y="16" width="18" height="18"/><use href="#poppy" x="160" y="12" width="22" height="22"/>
+      <use href="#daisy" x="198" y="6" width="24" height="24"/>
+      <use href="#poppy" x="238" y="12" width="22" height="22"/><use href="#daisy" x="284" y="16" width="18" height="18"/>
+      <use href="#corn" x="326" y="20" width="16" height="16"/><use href="#wheat" x="364" y="8" width="16" height="30"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero" id="top">
+  <img class="hero-photo" id="srcPhoto" alt="Roman a Romča" src="hero.jpg" />
+  <canvas id="petals"></canvas>
+  <div class="hero-copy">
+    <div class="kicker">Budeme se brát</div>
+    <h1>Roman <span class="amp">&</span> Romča</h1>
+    <div class="date">5. 6. 2027</div>
+    <div class="tag">dva z vesnice, jedna cesta · Stodola Habrovka</div>
+  </div>
+  <svg class="hero-grass" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 90 V52 Q30 30 48 52 Q62 22 80 50 Q100 34 118 54 Q140 26 160 50 Q186 36 200 56 Q226 20 248 52 Q270 38 292 56 Q318 28 340 52 Q362 40 380 58 Q404 24 430 52 Q452 36 470 54 Q496 30 518 52 Q540 42 560 58 Q586 22 610 52 Q632 34 652 56 Q676 28 700 52 Q722 40 742 58 Q768 26 790 52 Q812 34 834 56 Q858 30 880 52 Q902 42 922 58 Q946 24 970 52 Q992 36 1012 56 Q1036 28 1060 52 Q1082 40 1102 58 Q1128 26 1150 52 Q1172 36 1200 54 V90Z" fill="#fbf6ec"/>
+  </svg>
+  <div class="scroll-hint">pojď s námi<i></i></div>
+</header>
+
+<nav class="nav" id="nav">
+  <a href="#cesta">Naše cesta</a><a href="#odpocet">Odpočet</a><a href="#program">Program</a><a href="#misto">Místo</a><a href="#info">Info</a><a href="#faq">FAQ</a>
+</nav>
+
+<main>
+<!-- ===== SCROLL PŘÍBĚH ===== -->
+<section class="story" id="cesta" aria-label="Animovaný příběh: Romča a Roman jdou každý ze své vesnice ke kostelu">
+  <div class="stage" id="stage">
+    <div class="story-cap"><span class="k" id="capK">Naše cesta</span><h2 id="capT">Dva lidi. Dvě vesnice.</h2></div>
+    <svg id="scene" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMax meet" overflow="visible" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d4ea"/><stop offset=".7" stop-color="#e6f2f0"/><stop offset="1" stop-color="#fbf1d8"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".7" r=".7"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#e2a84e"/></radialGradient>
+        <clipPath id="doorClip"><path d="M462 955 V875 A38 38 0 0 1 538 875 V955Z"/></clipPath>
+                <symbol id="house" viewBox="0 0 60 56" overflow="visible">
+          <rect x="6" y="24" width="48" height="32" fill="#fffaf0" stroke="#d8cbb0"/>
+          <path d="M0 26 L30 2 L60 26Z" fill="#b5502f"/>
+          <rect x="40" y="6" width="7" height="14" fill="#8c3f27"/>
+          <rect x="14" y="32" width="10" height="10" fill="#7fb0d6" stroke="#fff" stroke-width="2"/>
+          <rect x="34" y="36" width="10" height="20" fill="#7a4c2b"/>
+        </symbol>
+        <symbol id="barn" viewBox="0 0 80 64" overflow="visible">
+          <path d="M4 26 L40 2 L76 26 V64 H4Z" fill="#9b4a2c"/>
+          <path d="M0 28 L40 0 L80 28" stroke="#5f2d1a" stroke-width="4" fill="none"/>
+          <rect x="26" y="34" width="28" height="30" fill="#e9d8b4"/>
+          <path d="M26 34 L54 64 M54 34 L26 64" stroke="#9b4a2c" stroke-width="3"/>
+        </symbol>
+        <symbol id="tree" viewBox="0 0 60 80" overflow="visible">
+          <rect x="27" y="48" width="6" height="32" fill="#7a5233"/>
+          <circle cx="30" cy="30" r="24" fill="#5f8a45"/><circle cx="18" cy="38" r="15" fill="#6c9850"/><circle cx="42" cy="36" r="16" fill="#527a3b"/><circle cx="30" cy="20" r="14" fill="#77a35a"/>
+        </symbol>
+        <symbol id="poplar" viewBox="0 0 30 90" overflow="visible">
+          <rect x="13" y="70" width="4" height="20" fill="#7a5233"/><ellipse cx="15" cy="40" rx="12" ry="38" fill="#4f7a3a"/>
+        </symbol>
+        <symbol id="chapel" viewBox="0 0 40 70" overflow="visible">
+          <rect x="8" y="30" width="24" height="40" fill="#fffaf0" stroke="#d8cbb0"/>
+          <path d="M4 32 L20 14 L36 32Z" fill="#b5502f"/><path d="M20 14 V2 M15 6 H25" stroke="#6b4a2a" stroke-width="2"/>
+          <path d="M15 70 V54 A5 5 0 0 1 25 54 V70Z" fill="#7a4c2b"/>
+        </symbol>
+      </defs>
+
+      <!-- obloha -->
+      <rect x="-2000" y="-1500" width="5000" height="2000" fill="url(#sky)"/>
+      <g transform="translate(720 120)">
+        <g class="sunrays" stroke="#f6d77a" stroke-width="5" stroke-linecap="round" opacity=".7">
+          <path d="M0 -70V-54M0 70V54M-70 0H-54M70 0H54M-50 -50L-39 -39M50 50L39 39M-50 50L-39 39M50 -50L39 -39"/>
+        </g>
+        <circle r="40" fill="#fbe08a"/>
+      </g>
+      <g opacity=".95">
+        <g class="cloud" style="animation-duration:90s;animation-delay:-20s"><g transform="translate(0 90)" fill="#fff"><ellipse cx="0" cy="0" rx="52" ry="18"/><ellipse cx="-20" cy="-12" rx="26" ry="18"/><ellipse cx="16" cy="-16" rx="30" ry="22"/></g></g>
+        <g class="cloud" style="animation-duration:120s;animation-delay:-80s"><g transform="translate(0 170)" fill="#fff" opacity=".85"><ellipse cx="0" cy="0" rx="40" ry="13"/><ellipse cx="-12" cy="-10" rx="22" ry="14"/><ellipse cx="14" cy="-12" rx="22" ry="16"/></g></g>
+        <g class="cloud" style="animation-duration:100s;animation-delay:-55s"><g transform="translate(0 50)" fill="#fff" opacity=".9"><ellipse cx="0" cy="0" rx="44" ry="14"/><ellipse cx="14" cy="-12" rx="24" ry="16"/></g></g>
+      </g>
+      <g stroke="#4a4a44" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6">
+        <path d="M300 150 q6 -6 12 0 q6 -6 12 0"/><path d="M330 135 q5 -5 10 0 q5 -5 10 0"/><path d="M560 190 q5 -5 10 0 q5 -5 10 0"/>
+      </g>
+
+      <!-- vzdálené kopce s políčky -->
+      <path d="M-2000 330 Q-400 180 120 270 Q330 300 500 250 Q700 200 900 270 Q1200 330 3000 260 V1500 H-2000Z" fill="#b5cf93"/>
+      <g opacity=".75">
+        <path d="M380 262 L520 246 L560 268 L410 285Z" fill="#e6c372"/>
+        <path d="M560 268 L700 236 L760 252 L600 282Z" fill="#9fbf74"/>
+        <path d="M40 280 L180 262 L220 286 L80 300Z" fill="#d9c46f"/>
+        <path d="M800 262 L940 270 L960 296 L820 290Z" fill="#e6c372"/>
+      </g>
+      <use href="#poplar" x="440" y="190" width="18" height="60"/><use href="#poplar" x="462" y="196" width="16" height="54"/>
+      <!-- větrný mlýn -->
+      <g transform="translate(610 205)">
+        <path d="M-8 40 L-5 0 H5 L8 40Z" fill="#f4ecdc" stroke="#d8cbb0"/>
+        <g class="windmill" stroke="#7a5233" stroke-width="2.5"><path d="M0 0 V-22 M0 0 V22 M0 0 H-22 M0 0 H22"/></g>
+      </g>
+
+      <path d="M-2000 400 Q-300 300 200 330 Q420 345 500 370 Q600 345 800 330 Q1300 300 3000 380 V1500 H-2000Z" fill="#a3c47d"/>
+
+      <!-- vesnice vlevo (Romča) -->
+      <g transform="translate(120 230)">
+        <use href="#house" x="0" y="34" width="54" height="50"/>
+        <use href="#chapel" x="58" y="10" width="34" height="62"/>
+        <use href="#house" x="96" y="38" width="50" height="46"/>
+        <use href="#tree" x="-30" y="30" width="40" height="54"/>
+        <use href="#house" x="140" y="48" width="40" height="36"/>
+      </g>
+      <!-- vesnice vpravo (Roman) -->
+      <g transform="translate(700 230)">
+        <use href="#house" x="0" y="44" width="44" height="40"/>
+        <use href="#barn" x="44" y="26" width="66" height="58"/>
+        <use href="#house" x="112" y="36" width="54" height="48"/>
+        <use href="#tree" x="160" y="30" width="40" height="54"/>
+      </g>
+      <!-- blízká louka -->
+      <path d="M-2000 470 Q-200 420 250 450 Q500 470 750 450 Q1200 420 3000 470 V1500 H-2000Z" fill="#8fb466"/>
+      <g id="meadowFlowers"></g>
+
+      <!-- cestičky -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M230 330 C190 430, 400 470, 330 570 S190 780, 280 880 S400 965, 452 968" stroke="#e7d3a6" stroke-width="30"/>
+        <path d="M770 330 C810 430, 600 470, 670 570 S810 780, 720 880 S600 965, 548 968" stroke="#e7d3a6" stroke-width="30"/>
+        <path d="M230 330 C190 430, 400 470, 330 570 S190 780, 280 880 S400 965, 452 968" stroke="#f3e5c4" stroke-width="12" stroke-dasharray="2 16"/>
+        <path d="M770 330 C810 430, 600 470, 670 570 S810 780, 720 880 S600 965, 548 968" stroke="#f3e5c4" stroke-width="12" stroke-dasharray="2 16"/>
+        <path id="pathL" d="M230 330 C190 430, 400 470, 330 570 S190 780, 280 880 S400 965, 452 968" stroke="none"/>
+        <path id="pathR" d="M770 330 C810 430, 600 470, 670 570 S810 780, 720 880 S600 965, 548 968" stroke="none"/>
+      </g>
+
+      <!-- cedule -->
+      <g transform="translate(200 345)">
+        <rect x="-2" y="-4" width="4" height="30" fill="#7a5233"/>
+        <rect x="-42" y="-26" width="84" height="24" rx="4" fill="#fffdf7" stroke="#7a5233" stroke-width="2"/>
+        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#d6483a">Romča</text>
+      </g>
+      <g transform="translate(800 345)">
+        <rect x="-2" y="-4" width="4" height="30" fill="#7a5233"/>
+        <rect x="-42" y="-26" width="84" height="24" rx="4" fill="#fffdf7" stroke="#7a5233" stroke-width="2"/>
+        <text x="0" y="-9" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#4a6fb5">Roman</text>
+      </g>
+
+      <!-- stromy a ploty u cest -->
+      <use href="#tree" x="370" y="400" width="54" height="72"/>
+      <use href="#tree" x="580" y="410" width="50" height="66"/>
+      <use href="#tree" x="120" y="560" width="70" height="94"/>
+      <use href="#tree" x="820" y="560" width="70" height="94"/>
+      <g stroke="#9a744c" stroke-width="4" stroke-linecap="round">
+        <path d="M60 760 H190 M60 790 H190 M70 745 V810 M110 745 V810 M150 745 V810 M190 745 V810"/>
+        <path d="M810 760 H940 M810 790 H940 M810 745 V810 M850 745 V810 M890 745 V810 M930 745 V810"/>
+      </g>
+      <!-- kupky sena -->
+      <g fill="#e2bf6a" stroke="#c69d45" stroke-width="2">
+        <path d="M430 640 Q460 590 490 640Z"/><path d="M520 690 Q552 636 584 690Z"/><path d="M70 680 Q100 630 130 680Z"/>
+      </g>
+
+      <!-- KOSTEL -->
+      <g id="church">
+        <ellipse cx="500" cy="958" rx="250" ry="16" fill="#6f914f" opacity=".5"/>
+        <path d="M320 715 L500 615 L680 715Z" fill="#a9472f"/>
+        <rect x="340" y="710" width="320" height="248" fill="#fbf7ef" stroke="#d8cfbf" stroke-width="2"/>
+        <g fill="#88b6d8" stroke="#fff" stroke-width="3">
+          <path d="M370 860 V800 A18 18 0 0 1 406 800 V860Z"/><path d="M594 860 V800 A18 18 0 0 1 630 800 V860Z"/>
+        </g>
+        <rect x="440" y="500" width="120" height="458" fill="#fffaf0" stroke="#d8cfbf" stroke-width="2"/>
+        <path d="M428 506 Q500 440 572 506Z" fill="#3f6e5c"/>
+        <path d="M470 470 Q500 380 530 470Z" fill="#3f6e5c"/>
+        <circle cx="500" cy="410" r="9" fill="#3f6e5c"/>
+        <path d="M500 400 V360 M488 374 H512" stroke="#c9a24f" stroke-width="5" stroke-linecap="round"/>
+        <!-- zvonice -->
+        <path d="M476 600 V560 A24 24 0 0 1 524 560 V600Z" fill="#3a2e26"/>
+        <g id="bell"><path d="M500 548 v6" stroke="#8a6a2a" stroke-width="3"/><path d="M488 584 Q488 556 500 554 Q512 556 512 584 Z" fill="#d9a93a"/><circle cx="500" cy="587" r="3" fill="#8a6a2a"/></g>
+        <!-- hodiny ve 13:00 -->
+        <circle cx="500" cy="660" r="22" fill="#fff" stroke="#3a2e26" stroke-width="3"/>
+        <path d="M500 660 V644 M500 660 L508 652" stroke="#3a2e26" stroke-width="3" stroke-linecap="round"/>
+        <!-- dveře -->
+        <path d="M462 955 V875 A38 38 0 0 1 538 875 V955Z" fill="url(#glow)"/>
+        <g clip-path="url(#doorClip)">
+          <rect id="leafL" class="leaf" x="462" y="835" width="38" height="120" fill="#8a5a36" stroke="#5e3a20" stroke-width="2"/>
+          <rect id="leafR" class="leaf" x="500" y="835" width="38" height="120" fill="#8a5a36" stroke="#5e3a20" stroke-width="2"/>
+        </g>
+        <path d="M462 955 V875 A38 38 0 0 1 538 875 V955" fill="none" stroke="#5e3a20" stroke-width="4"/>
+        <rect x="440" y="955" width="120" height="10" rx="3" fill="#d8cfbf"/>
+        <!-- věnec nad dveřmi -->
+        <g transform="translate(500 830)"><use href="#poppy" x="-22" y="-8" width="14" height="14"/><use href="#daisy" x="-7" y="-12" width="14" height="14"/><use href="#corn" x="8" y="-8" width="14" height="14"/></g>
+        <g id="floatHearts" fill="#d6483a">
+          <path class="fh" style="--dx:-40px" d="M500 600 c-6 -6 -6 -12 0 -12 c6 0 6 6 0 12z"/>
+          <path class="fh" style="--dx:30px" d="M500 600 c-6 -6 -6 -12 0 -12 c6 0 6 6 0 12z"/>
+          <path class="fh" style="--dx:-10px" d="M500 600 c-6 -6 -6 -12 0 -12 c6 0 6 6 0 12z"/>
+          <path class="fh" style="--dx:50px" d="M500 600 c-6 -6 -6 -12 0 -12 c6 0 6 6 0 12z"/>
+          <path class="fh" style="--dx:-55px" d="M500 600 c-6 -6 -6 -12 0 -12 c6 0 6 6 0 12z"/>
+        </g>
+      </g>
+
+      <!-- srdíčko při setkání -->
+      <g id="meetHeart" opacity="0"><path d="M0 8 C-16 -6 -14 -20 -4 -20 C0 -20 0 -16 0 -14 C0 -16 0 -20 4 -20 C14 -20 16 -6 0 8Z" fill="#d6483a"/></g>
+
+      <!-- ROMČA -->
+      <g id="romca">
+        <g class="char">
+          <path d="M-16 -134 Q-50 -80 -42 -16 L42 -16 Q50 -80 16 -134Z" fill="#fff" opacity=".6"/>
+          <g fill="#b8703f"><circle cx="-18" cy="-112" r="14"/><circle cx="18" cy="-112" r="14"/><circle cx="-21" cy="-96" r="12"/><circle cx="21" cy="-96" r="12"/><circle cx="-17" cy="-84" r="9"/><circle cx="17" cy="-84" r="9"/></g>
+          <ellipse class="shoeL" cx="-8" cy="-2" rx="6" ry="3" fill="#e9dfd0"/>
+          <ellipse class="shoeR" cx="8" cy="-2" rx="6" ry="3" fill="#e9dfd0"/>
+          <g class="dress">
+            <path d="M-40 -2 Q-30 -40 -14 -64 L14 -64 Q30 -40 40 -2Z" fill="#fff" stroke="#e4dccd" stroke-width="1.5"/>
+            <path d="M-40 -2 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0" fill="#fff" stroke="#e4dccd" stroke-width="1.5"/>
+            <path d="M-26 -30 Q0 -24 26 -30" stroke="#efe7d8" stroke-width="1.5" fill="none"/>
+          </g>
+          <path d="M-14 -64 L-12 -90 Q0 -94 12 -90 L14 -64Z" fill="#fff" stroke="#e4dccd" stroke-width="1.5"/>
+          <rect x="-15" y="-67" width="30" height="5" rx="2" fill="#a3c47d"/>
+          <rect x="-4" y="-100" width="8" height="12" fill="#f1c9a8"/>
+          <path d="M-13 -88 L-5 -66 M13 -88 L5 -66" stroke="#f1c9a8" stroke-width="6" stroke-linecap="round"/>
+          <g transform="translate(0 -62)">
+            <path d="M-3 0 L-6 18 M3 0 L6 18 M0 0 V18" stroke="#5f8a45" stroke-width="2"/>
+            <use href="#poppy" x="-14" y="-12" width="14" height="14"/><use href="#daisy" x="-4" y="-16" width="13" height="13"/><use href="#corn" x="2" y="-10" width="13" height="13"/><use href="#daisy" x="-10" y="-4" width="11" height="11"/><use href="#poppy" x="2" y="-2" width="11" height="11"/>
+          </g>
+          <g fill="#b8703f"><circle cx="-22" cy="-128" r="11"/><circle cx="22" cy="-128" r="11"/><circle cx="-25" cy="-112" r="10"/><circle cx="25" cy="-112" r="10"/></g>
+          <ellipse cx="0" cy="-116" rx="18" ry="21" fill="#f6d5bd"/>
+          <g fill="#c27a45"><circle cx="-12" cy="-136" r="9"/><circle cx="0" cy="-140" r="9"/><circle cx="12" cy="-136" r="9"/><circle cx="-19" cy="-126" r="7"/><circle cx="19" cy="-126" r="7"/><circle cx="-21" cy="-114" r="6"/><circle cx="21" cy="-114" r="6"/><circle cx="-20" cy="-102" r="6"/><circle cx="20" cy="-102" r="6"/></g>
+          <path d="M-15 -128 Q-6 -136 2 -129 Q8 -134 15 -127" stroke="#a8622f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g fill="none" stroke="#8c6b4f" stroke-width="1.6"><circle cx="-7.5" cy="-117" r="6.2"/><circle cx="7.5" cy="-117" r="6.2"/><path d="M-1.3 -117.5 Q0 -119 1.3 -117.5"/></g>
+          <path d="M-10 -117 Q-7.5 -119.5 -5 -117 M5 -117 Q7.5 -119.5 10 -117" stroke="#3b2a20" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          <circle cx="-11" cy="-108" r="3" fill="#f2a7a0" opacity=".7"/><circle cx="11" cy="-108" r="3" fill="#f2a7a0" opacity=".7"/>
+          <path d="M-4.5 -104.5 Q0 -101 4.5 -104.5" stroke="#b4544a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <g fill="#c98a63" opacity=".6"><circle cx="-3" cy="-110" r=".7"/><circle cx="3" cy="-110" r=".7"/><circle cx="0" cy="-109" r=".7"/></g>
+          <g id="wreath"></g>
+        </g>
+      </g>
+
+      <!-- ROMAN -->
+      <g id="roman">
+        <g class="char">
+          <g class="legL"><rect x="-10" y="-52" width="8" height="50" rx="3" fill="#2e3a55"/><ellipse cx="-6" cy="-1" rx="7" ry="3" fill="#1f1f22"/></g>
+          <g class="legR"><rect x="2" y="-52" width="8" height="50" rx="3" fill="#2e3a55"/><ellipse cx="6" cy="-1" rx="7" ry="3" fill="#1f1f22"/></g>
+          <g class="armL"><rect x="-28" y="-95" width="8" height="42" rx="4" fill="#2e3a55"/><circle cx="-24" cy="-52" r="4.5" fill="#e8b994"/></g>
+          <g class="armR"><rect x="20" y="-95" width="8" height="42" rx="4" fill="#2e3a55"/><circle cx="24" cy="-52" r="4.5" fill="#e8b994"/></g>
+          <path d="M-20 -48 L-22 -96 Q0 -103 22 -96 L20 -48Z" fill="#2e3a55"/>
+          <path d="M-9 -98 L0 -70 L9 -98Z" fill="#fff"/>
+          <path d="M-6 -94 L0 -91 L6 -94 L6 -88 L0 -91 L-6 -88Z" fill="#7a2e26"/>
+          <path d="M0 -70 V-50" stroke="#1f2638" stroke-width="1.5"/>
+          <circle cx="0" cy="-64" r="1.5" fill="#c9a24f"/><circle cx="0" cy="-56" r="1.5" fill="#c9a24f"/>
+          <use href="#poppy" x="-19" y="-92" width="11" height="11"/>
+          <rect x="-4" y="-104" width="8" height="10" fill="#e8b994"/>
+          <ellipse cx="-19" cy="-122" rx="4" ry="5.5" fill="#dba57f"/><ellipse cx="19" cy="-122" rx="4" ry="5.5" fill="#dba57f"/>
+          <ellipse cx="0" cy="-123" rx="18" ry="22" fill="#e6b48d"/>
+          <path d="M-18 -128 Q-20 -148 0 -149 Q20 -148 18 -128 Q15 -138 8 -140 Q0 -136 -9 -140 Q-15 -138 -18 -128Z" fill="#2b211c"/>
+          <path d="M-18 -124 Q-19 -100 0 -97 Q19 -100 18 -124 Q16 -112 10 -112 Q0 -116 -10 -112 Q-16 -112 -18 -124Z" fill="#2b211c"/>
+          <path d="M-8 -111 Q0 -104 8 -111 Q0 -108.5 -8 -111Z" fill="#fff" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M-13 -131 L-4 -132 M4 -132 L13 -131" stroke="#2b211c" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M-11 -125 Q-8 -128 -5 -125 M5 -125 Q8 -128 11 -125" stroke="#2b211c" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <path d="M0 -124 Q-2 -118 1 -117" stroke="#c48b64" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+    </svg>
+    <div class="story-progress"><i id="storyBar"></i></div>
+  </div>
+</section>
+
+<svg class="divider" aria-hidden="true"><use href="#flowerrow"/></svg>
+
+<section class="section" id="odpocet">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">Už se to blíží</div>
+      <h2>Odpočet do velkého dne</h2>
+      <p>5. června 2027 · obřad ve 13:00</p>
+    </div>
+    <div class="card countdown" data-reveal>
+      <div class="count"><b id="days">—</b><span>dní</span></div>
+      <div class="count"><b id="hours">—</b><span>hodin</span></div>
+      <div class="count"><b id="mins">—</b><span>minut</span></div>
+      <div class="count"><b id="secs">—</b><span>sekund</span></div>
+    </div>
+    <div class="card priority" data-reveal>
+      <div class="priority-title"><b>Nejdůležitější</b><span>Tři věci, které budete nejspíš potřebovat jako první.</span></div>
+      <div class="priority-grid">
+        <button class="priority-card" type="button" data-open="rsvp"><span class="ico">✉️</span><strong>Potvrdit účast</strong><small>Počet osob + alergie</small></button>
+        <button class="priority-card" type="button" id="photosTop"><span class="ico">📸</span><strong>Fotky</strong><small>Společné album</small></button>
+        <button class="priority-card" type="button" data-open="gift"><span class="ico">🎁</span><strong>Svatební dar</strong><small>QR platba + účet</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="liveNow">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">V den svatby</div>
+      <h2>Co se děje právě teď?</h2>
+      <p>Program se bude měnit automaticky podle času.</p>
+    </div>
+    <div class="card live-card" data-reveal>
+      <div class="live-ico" id="liveIco">💛</div>
+      <div class="live-copy" style="flex:1">
+        <strong id="liveTitle">Ještě se těšíme</strong><small id="liveSub">V den svatby tu uvidíte, co právě probíhá a co následuje.</small>
+        <div class="live-bar"><i id="liveProgress"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="weather">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">Habrovka</div>
+      <h2>Počasí na svatbu</h2>
+      <p>Předpověď se automaticky zobrazí, až bude termín dostatečně blízko.</p>
+    </div>
+    <div class="card weather-card" data-reveal>
+      <div class="weather-ico" id="weatherIco">☀️</div>
+      <div class="weather-copy">
+        <strong id="weatherTitle">Předpověď zatím spí</strong><small id="weatherText">Přibližně 7–10 dní před svatbou se tady objeví aktuální výhled.</small>
+        <div class="weather-tip" id="weatherTip">Až bude předpověď dostupná, přidáme i jednoduchý tip, co si vzít na sebe.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="divider" aria-hidden="true"><use href="#flowerrow"/></svg>
+
+<section class="section" id="program">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">5. 6. 2027</div>
+      <h2>Náš den</h2>
+      <p>Orientační harmonogram svatebního dne.</p>
+    </div>
+    <div class="program" id="programLine">
+      <span class="fill"></span>
+      <div class="card p" data-reveal><div class="pi">💍</div><div class="t">13:00</div><strong>Obřad</strong><small>Řekneme si ano.</small></div>
+      <div class="card p" data-reveal><div class="pi">🥂</div><div class="t">14:00</div><strong>Gratulace & focení</strong><small>Přípitek a společné fotky.</small></div>
+      <div class="card p" data-reveal><div class="pi">🍽️</div><div class="t">15:00</div><strong>Hostina</strong><small>Jídlo, pohoda a společný čas.</small></div>
+      <div class="card p" data-reveal><div class="pi">🎂</div><div class="t">18:00</div><strong>Dort</strong><small>Něco sladkého.</small></div>
+      <div class="card p" data-reveal><div class="pi">🪩</div><div class="t">20:00</div><strong>Party</strong><small>Hudba, tanec a zábava.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="misto">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="card venue" data-reveal>
+        <div class="eyebrow">Kde se potkáme</div>
+        <h3>Stodola Habrovka</h3>
+        <p><b>Čejkovice 11, 538 21 Mladoňovice-Slatiňany</b><br />Na místě budeme mít obřad i následnou oslavu.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%C4%8Cejkovice+11%2C+538+21+Mlado%C5%88ovice-Slati%C5%88any" target="_blank" rel="noopener">📍 Otevřít navigaci</a>
+          <button class="btn ghost" type="button" id="copyAddress">Kopírovat adresu</button>
+        </div>
+      </div>
+      <div class="card venue" data-reveal style="background:var(--wheat-s)">
+        <div class="eyebrow">Pro jistotu</div>
+        <h3>Praktické info</h3>
+        <p>Svatba bude pouze pro dospělé. Alergie nebo dietu nám napište rovnou při potvrzení účasti.</p>
+        <div class="actions"><button class="btn meadow" type="button" data-open="rsvp">Potvrdit účast</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="info">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">Po ruce</div>
+      <h2>Další užitečné</h2>
+      <p>Pár drobností navíc.</p>
+    </div>
+    <div class="utilities">
+      <a class="card utility" data-reveal href="https://www.google.com/maps/search/?api=1&query=%C4%8Cejkovice+11%2C+538+21+Mlado%C5%88ovice-Slati%C5%88any" target="_blank" rel="noopener"><div class="uico">📍</div><h3>Místo</h3><p>Otevřít navigaci do Stodoly Habrovka.</p></a>
+      <button class="card utility" data-reveal type="button" id="calendarBtn"><div class="uico">📅</div><h3>Kalendář</h3><p>Uložit si svatbu do kalendáře.</p></button>
+      <button class="card utility" data-reveal type="button" data-open="song"><div class="uico">🎵</div><h3>Písnička pro DJ</h3><p>Pošlete nám tip, který chcete slyšet.</p></button>
+      <button class="card utility" data-reveal type="button" id="missionBtn"><div class="uico">✨</div><h3>Svatební mise</h3><p>Vylosujte si malý úkol na svatební den.</p></button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">Často se ptáte</div>
+      <h2>FAQ</h2>
+      <p>Co je dobré vědět předem.</p>
+    </div>
+    <div class="faq">
+      <details class="card" data-reveal><summary>👶 Je svatba s dětmi?</summary><p>Náš svatební den bude <b>pouze pro dospělé</b>. Děkujeme za pochopení a těšíme se, že si ho společně pořádně užijeme. 🧡</p></details>
+      <details class="card" data-reveal><summary>🍽️ Co když mám alergii nebo speciální dietu?</summary><p>Stačí ji uvést při potvrzení účasti.</p></details>
+      <details class="card" data-reveal><summary>📸 Kam máme dávat fotky?</summary><p>Do našeho společného Google Photos alba. Tlačítko Fotky najdete hned pod odpočtem.</p></details>
+      <details class="card" data-reveal><summary>🎁 Jak je to se svatebním darem?</summary><p>Největší radost nám udělá, když si den užijete s námi. Pokud nás chcete potěšit navíc, můžete přispět na společné zážitky přes QR platbu nebo účet.</p></details>
+      <details class="card" data-reveal><summary>🕐 V kolik máme dorazit?</summary><p>Obřad začíná ve 13:00, proto doporučujeme dorazit s malou rezervou.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <div class="eyebrow">Jen tak pro zábavu</div>
+      <h2>Jak dobře nás znáte?</h2>
+      <p>Deset rychlých otázek. Některé odpovědi možná překvapí.</p>
+    </div>
+    <div style="text-align:center" data-reveal><button class="btn" type="button" data-open="quiz">❓ Spustit mini kvíz</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 120 V80 Q200 50 400 76 Q600 96 800 70 Q1000 46 1200 78 V120Z" fill="#c9dcae"/>
+    <g fill="#7a8b63">
+      <rect x="140" y="56" width="36" height="26"/><path d="M134 58 L158 40 L182 58Z"/>
+      <rect x="190" y="62" width="28" height="20"/><path d="M186 64 L204 50 L222 64Z"/>
+      <rect x="575" y="40" width="50" height="44"/><rect x="590" y="10" width="20" height="36"/><path d="M586 12 L600 -6 L614 12Z"/><path d="M570 42 L600 24 L630 42Z"/>
+      <rect x="980" y="58" width="36" height="24"/><path d="M974 60 L998 42 L1022 60Z"/>
+      <circle cx="1060" cy="58" r="16"/><rect x="1057" y="62" width="6" height="20"/>
+      <circle cx="100" cy="60" r="14"/><rect x="97" y="64" width="6" height="18"/>
+    </g>
+  </svg>
+  <b>Roman <span class="hand" style="color:var(--poppy)">&</span> Romča</b>
+  <div>5. 6. 2027 · Stodola Habrovka · těšíme se na vás ♡</div>
+</footer>
+
+<dialog id="rsvp"><div class="modal">
+  <div class="mh"><h3>Potvrzení účasti</h3><button class="x" type="button" data-close aria-label="Zavřít">×</button></div>
+  <p style="color:var(--muted);font-size:13px">Dejte nám vědět, jestli dorazíte. Údaje po odeslání přijdou Romanovi e-mailem.</p>
+  <form id="rsvpForm">
+    <div class="f"><label>Jméno *</label><input name="name" required autocomplete="name" placeholder="Jméno a příjmení" /></div>
+    <div class="g2">
+      <div class="f"><label>Účast *</label><select name="attend" required><option value="Ano, dorazím">Ano, dorazím</option><option value="Ne, nedorazím">Ne, nedorazím</option></select></div>
+      <div class="f"><label>Počet osob *</label><input name="adults" type="number" min="1" max="6" value="1" required /></div>
+    </div>
+    <div class="f"><label>Alergie / dieta / poznámka</label><textarea name="note" placeholder="Např. bezlepková dieta, alergie…"></textarea></div>
+    <div class="actions"><button class="btn" type="submit">Odeslat potvrzení</button></div>
+    <div class="privacy">Údaje slouží pouze k organizaci svatby.</div>
+  </form>
+</div></dialog>
+
+<dialog id="gift"><div class="modal">
+  <div class="mh"><h3>Svatební dar</h3><button class="x" type="button" data-close aria-label="Zavřít">×</button></div>
+  <p style="color:var(--muted);font-size:13px;line-height:1.6">Největší radost nám udělá, když si den užijete s námi. Pokud nás chcete potěšit navíc, můžete přispět na společné zážitky.</p>
+  <div class="qrbox">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=8&data=SPD%2A1.0%2AACC%3ACZ3255000000001023638212%2ACC%3ACZK%2AX-URL%3Ahttps%3A%2F%2Frb.cz" alt="QR platba" />
+    <div class="account"><b>1023638212 / 5500</b><small>IBAN: CZ32 5500 0000 0010 2363 8212</small></div>
+    <div class="actions" style="justify-content:center"><button class="btn wheat" type="button" id="copyAccount">Kopírovat účet</button></div>
+  </div>
+</div></dialog>
+
+<dialog id="song"><div class="modal">
+  <div class="mh"><h3>Písnička pro DJ</h3><button class="x" type="button" data-close aria-label="Zavřít">×</button></div>
+  <p style="color:var(--muted);font-size:13px">Máte skladbu, která na party nesmí chybět?</p>
+  <form id="songForm">
+    <div class="f"><label>Jméno (volitelně)</label><input name="name" placeholder="Kdo posílá tip?" /></div>
+    <div class="f"><label>Interpret / skladba *</label><input name="song" required placeholder="Např. Queen – Don’t Stop Me Now" /></div>
+    <div class="actions"><button class="btn" type="submit">Odeslat tip</button></div>
+  </form>
+</div></dialog>
+
+<dialog id="mission"><div class="modal">
+  <div class="mh"><h3>Svatební mise</h3><button class="x" type="button" data-close aria-label="Zavřít">×</button></div>
+  <div style="padding:22px 8px;text-align:center">
+    <div style="font-size:42px">✨</div>
+    <p id="missionText" style="font:600 26px/1.25 var(--serif);margin:12px auto;max-width:420px"></p>
+    <button class="btn wheat" type="button" id="missionAgain">Vylosovat jinou</button>
+  </div>
+</div></dialog>
+
+<dialog id="quiz"><div class="modal">
+  <div class="mh"><h3>Mini svatební kvíz</h3><button class="x" type="button" data-close aria-label="Zavřít">×</button></div>
+  <p style="color:var(--muted);font-size:13px">Jak dobře znáte Romana a Romču?</p>
+  <div id="quizBody"></div>
+  <div id="quizScore" class="quiz-score"></div>
+  <div class="actions"><button class="btn" id="quizFinish" type="button">Vyhodnotit</button><button class="btn wheat" id="quizReset" type="button">Zkusit znovu</button></div>
+</div></dialog>
+
+<canvas id="fx"></canvas>
+<div class="toast" id="toast"></div>
+
+<script>
+const PHOTO_URL = 'https://photos.app.goo.gl/teRP6gVjNsG8s2Co9';
+const EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/fronekroman@seznam.cz';
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const $ = (s, r = document) => r.querySelector(s);
+const all = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(window.__toast); window.__toast = setTimeout(() => t.classList.remove('show'), 2600);
+}
+function openDialog(id) { const d = document.getElementById(id); if (d && !d.open) d.showModal(); }
+all('[data-open]').forEach(b => b.addEventListener('click', () => openDialog(b.dataset.open)));
+all('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+all('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+$('#photosTop').addEventListener('click', () => window.open(PHOTO_URL, '_blank', 'noopener'));
+$('#copyAddress').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('Stodola Habrovka, Čejkovice 11, 538 21 Mladoňovice-Slatiňany'); toast('Adresa zkopírována 📍'); }
+  catch (e) { toast('Adresa: Čejkovice 11, Mladoňovice-Slatiňany'); }
+});
+$('#copyAccount').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('1023638212/5500'); toast('Číslo účtu zkopírováno 💛'); }
+  catch (e) { toast('Účet: 1023638212/5500'); }
+});
+
+/* ---------- reveal ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+all('[data-reveal]').forEach(el => io.observe(el));
+
+/* ---------- aktivní položka v menu ---------- */
+const navLinks = all('#nav a');
+const navIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+navLinks.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) navIO.observe(s); });
+
+/* ---------- okvětní lístky v úvodu ---------- */
+(function petals() {
+  const c = $('#petals'), ctx = c.getContext('2d');
+  if (REDUCED) return;
+  const cols = ['#d6483a', '#e86a55', '#ffffff', '#f6e6b4', '#4a6fb5'];
+  let W, H, ps = [], running = true;
+  function size() { const r = c.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; H = r.height; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); }
+  size(); addEventListener('resize', size);
+  const n = innerWidth < 600 ? 18 : 34;
+  for (let i = 0; i < n; i++) ps.push({ x: Math.random() * W, y: Math.random() * H, s: 4 + Math.random() * 6, v: .3 + Math.random() * .7, a: Math.random() * 6, w: .01 + Math.random() * .02, c: cols[i % cols.length] });
+  new IntersectionObserver(([e]) => { running = e.isIntersecting; if (running) loop(); }).observe(c);
+  function loop() {
+    if (!running) return;
+    ctx.clearRect(0, 0, W, H);
+    for (const p of ps) {
+      p.y += p.v; p.a += p.w; p.x += Math.sin(p.a) * .6;
+      if (p.y > H + 10) { p.y = -10; p.x = Math.random() * W; }
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.globalAlpha = .85;
+      ctx.fillStyle = p.c; ctx.beginPath(); ctx.ellipse(0, 0, p.s, p.s * .55, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    }
+    requestAnimationFrame(loop);
+  }
+})();
+
+/* ---------- konfety z kvítků (po odeslání atd.) ---------- */
+function burst(x = innerWidth / 2, y = innerHeight / 2) {
+  if (REDUCED) return;
+  const c = $('#fx'), ctx = c.getContext('2d'), d = devicePixelRatio || 1;
+  c.width = innerWidth * d; c.height = innerHeight * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+  const cols = ['#d6483a', '#4a6fb5', '#e6c372', '#7fa35b', '#ffffff'];
+  const ps = Array.from({ length: 90 }, (_, i) => { const a = Math.random() * Math.PI * 2, v = 4 + Math.random() * 8; return { x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 5, r: Math.random() * 6, c: cols[i % cols.length], s: 4 + Math.random() * 5 }; });
+  let t = 0;
+  (function f() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (const p of ps) { p.vy += .25; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += .1;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.globalAlpha = Math.max(0, 1 - t / 110); ctx.fillStyle = p.c;
+      ctx.beginPath(); ctx.ellipse(0, 0, p.s, p.s * .5, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); }
+    if (++t < 110) requestAnimationFrame(f); else ctx.clearRect(0, 0, innerWidth, innerHeight);
+  })();
+}
+
+/* ---------- SCROLL PŘÍBĚH ---------- */
+(function story() {
+  const svg = $('#scene'), stage = $('#stage'), sec = $('#cesta');
+  const L = $('#pathL'), R = $('#pathR'), lenL = L.getTotalLength(), lenR = R.getTotalLength();
+  const romca = $('#romca'), roman = $('#roman');
+  const leafL = $('#leafL'), leafR = $('#leafR'), heart = $('#meetHeart');
+  const capT = $('#capT'), capK = $('#capK'), bar = $('#storyBar');
+
+  // věneček z kvítí pro nevěstu
+  const wr = $('#wreath'), kinds = ['daisy', 'poppy', 'corn'];
+  for (let i = 0; i < 9; i++) {
+    const a = (-160 + i * 17.5) * Math.PI / 180, x = Math.cos(a) * 24, y = -122 + Math.sin(a) * 24;
+    const u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    u.setAttribute('href', '#' + kinds[i % 3]); u.setAttribute('x', x - 5.5); u.setAttribute('y', y - 5.5); u.setAttribute('width', 11); u.setAttribute('height', 11);
+    wr.appendChild(u);
+  }
+  // kvítí na louce (deterministicky)
+  const mf = $('#meadowFlowers'); let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 120; i++) {
+    const y = 480 + rnd() * 500, x = -200 + rnd() * 1400, s = 6 + (y - 480) / 500 * 10;
+    const u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    u.setAttribute('href', '#' + ['poppy', 'daisy', 'corn', 'poppy'][i % 4]);
+    u.setAttribute('x', x); u.setAttribute('y', y); u.setAttribute('width', s); u.setAttribute('height', s);
+    mf.appendChild(u);
+  }
+
+  // na úzkém displeji ořízneme scénu, aby postavičky byly větší
+  function fit() {
+    const a = stage.clientWidth / stage.clientHeight;
+    const w = clamp(1000 * a, 640, 1000);
+    svg.setAttribute('viewBox', `${(1000 - w) / 2} 0 ${w} 1000`);
+  }
+  fit(); addEventListener('resize', fit);
+
+  const caps = [
+    [0, 'Naše cesta', 'Dva lidi. Dvě vesnice.'],
+    [.06, 'Scrolluj dál', 'Romča vyráží z jedné strany…'],
+    [.26, 'Scrolluj dál', '…Roman z té druhé.'],
+    [.46, 'Přes louky a kolem stodol', 'Každý svou cestičkou.'],
+    [.66, 'A pak…', 'Potkáme se u kostela.'],
+    [.78, 'Ruku v ruce', 'Jdeme spolu dovnitř.'],
+    [.92, '5. 6. 2027 · 13:00', 'A tam si řekneme ANO 💍'],
+  ];
+  let capIdx = -1, married = false;
+  const depth = y => .62 + .62 * clamp((y - 330) / 640);
+
+  function place(el, x, y, s, op, phase, amp, lean) {
+    el.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s.toFixed(3)}) rotate(${lean.toFixed(1)})`);
+    el.style.opacity = op;
+    const ch = el.firstElementChild, k = Math.sin(phase) * amp;
+    ch.setAttribute('transform', `translate(0 ${(-Math.abs(Math.cos(phase)) * 3 * amp).toFixed(2)})`);
+    const lg = el.querySelector('.legL'), rg = el.querySelector('.legR');
+    if (lg) {
+      lg.setAttribute('transform', `rotate(${(k * 22).toFixed(1)} -6 -52)`);
+      rg.setAttribute('transform', `rotate(${(-k * 22).toFixed(1)} 6 -52)`);
+      el.querySelector('.armL').setAttribute('transform', `rotate(${(-k * 18).toFixed(1)} -24 -92)`);
+      el.querySelector('.armR').setAttribute('transform', `rotate(${(k * 18).toFixed(1)} 24 -92)`);
+    } else {
+      el.querySelector('.dress').setAttribute('transform', `skewX(${(k * 6).toFixed(1)})`);
+      el.querySelector('.shoeL').setAttribute('transform', `translate(0 ${(Math.max(0, k) * -4).toFixed(1)})`);
+      el.querySelector('.shoeR').setAttribute('transform', `translate(0 ${(Math.max(0, -k) * -4).toFixed(1)})`);
+    }
+  }
+
+  let ticking = false;
+  function update() {
+    ticking = false;
+    const r = sec.getBoundingClientRect();
+    const p = clamp(-r.top / (r.height - innerHeight));
+    bar.style.width = (p * 100).toFixed(1) + '%';
+
+    const walk = ease(clamp(p / .68));
+    const enter = ease(clamp((p - .82) / .1));
+    const pl = L.getPointAtLength(lenL * walk), pr = R.getPointAtLength(lenR * walk);
+    const walking = (p < .68 && p > 0) || (enter > 0 && enter < 1);
+    const amp = walking ? 1 : 0;
+    const meet = clamp((p - .68) / .06) * (1 - enter);
+    const phase = walk * lenL * .07 + enter * 18;
+
+    const xl = lerp(pl.x, 490, enter), yl = lerp(pl.y, 940, enter);
+    const xr = lerp(pr.x, 510, enter), yr = lerp(pr.y, 940, enter);
+    const fade = 1 - clamp((enter - .55) / .45);
+    place(romca, xl, yl, depth(yl) * (1 - .25 * enter), fade, phase, amp, meet * 6);
+    place(roman, xr, yr, depth(yr) * (1 - .25 * enter), fade, phase + Math.PI / 2, amp, -meet * 6);
+
+    // srdíčko
+    const h = clamp((p - .7) / .04) * (1 - clamp((p - .8) / .03));
+    const hs = h ? .6 + .7 * Math.sin(Math.min(1, h) * Math.PI / 2) : 0;
+    heart.setAttribute('transform', `translate(500 ${760 - h * 24}) scale(${(hs * 1.4).toFixed(2)})`);
+    heart.setAttribute('opacity', h.toFixed(2));
+
+    // dveře
+    const door = clamp((p - .76) / .06) * (1 - clamp((p - .93) / .04));
+    const sx = 1 - .88 * door;
+    leafL.style.transform = `scaleX(${sx})`; leafR.style.transform = `scaleX(${sx})`;
+
+    // svatba!
+    const m = p > .95;
+    if (m !== married) { married = m; stage.classList.toggle('married', m); if (m && r.bottom > innerHeight * .7) burst(innerWidth / 2, innerHeight * .55); }
+
+    // titulky
+    let i = 0; for (let j = 0; j < caps.length; j++) if (p >= caps[j][0]) i = j;
+    if (i !== capIdx) {
+      capIdx = i; capT.classList.add('swap');
+      setTimeout(() => { capK.textContent = caps[i][1]; capT.textContent = caps[i][2]; capT.classList.remove('swap'); }, 180);
+    }
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+})();
+
+/* ---------- linka programu se plní při scrollu ---------- */
+(function programLine() {
+  const pl = $('#programLine'), fill = pl.querySelector('.fill');
+  function f() { const r = pl.getBoundingClientRect(); fill.style.height = (clamp((innerHeight * .6 - r.top) / r.height) * 100).toFixed(1) + '%'; }
+  addEventListener('scroll', f, { passive: true }); f();
+})();
+
+/* ---------- odpočet ---------- */
+const target = new Date('2027-06-05T13:00:00+02:00').getTime();
+function setNum(id, v) { const el = $('#' + id); if (el.textContent !== v) { el.textContent = v; el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); } }
+function tick() {
+  let d = Math.max(0, target - Date.now());
+  const days = Math.floor(d / 86400000); d %= 86400000;
+  const h = Math.floor(d / 3600000); d %= 3600000;
+  const m = Math.floor(d / 60000); d %= 60000;
+  const s = Math.floor(d / 1000);
+  setNum('days', String(days)); setNum('hours', String(h).padStart(2, '0'));
+  setNum('mins', String(m).padStart(2, '0')); setNum('secs', String(s).padStart(2, '0'));
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------- co se děje právě teď ---------- */
+const stages = [
+  { start: new Date('2027-06-05T13:00:00+02:00').getTime(), end: new Date('2027-06-05T14:00:00+02:00').getTime(), ico: '💍', title: 'Právě probíhá obřad', next: 'Další: gratulace a focení ve 14:00', card: 0 },
+  { start: new Date('2027-06-05T14:00:00+02:00').getTime(), end: new Date('2027-06-05T15:00:00+02:00').getTime(), ico: '🥂', title: 'Právě jsou gratulace a focení', next: 'Další: hostina v 15:00', card: 1 },
+  { start: new Date('2027-06-05T15:00:00+02:00').getTime(), end: new Date('2027-06-05T20:00:00+02:00').getTime(), ico: '🍽️', title: 'Právě probíhá hostina', next: 'Další: party ve 20:00', card: 2 },
+  { start: new Date('2027-06-05T20:00:00+02:00').getTime(), end: new Date('2027-06-06T04:00:00+02:00').getTime(), ico: '🪩', title: 'Party je v plném proudu', next: 'Teď už jen hudba, tanec a zábava ♡', card: 4 },
+];
+function fmt(ms) { const min = Math.max(0, Math.ceil(ms / 60000)); if (min < 60) return min + ' min'; const h = Math.floor(min / 60), m = min % 60; return m ? h + ' h ' + m + ' min' : h + ' h'; }
+function updateLive() {
+  const now = Date.now();
+  all('.program .p').forEach(c => c.classList.remove('current'));
+  if (now < stages[0].start) { $('#liveIco').textContent = '💛'; $('#liveTitle').textContent = 'Ještě se těšíme'; $('#liveSub').textContent = 'V den svatby se tady automaticky zobrazí aktuální část programu.'; $('#liveProgress').style.width = '0%'; return; }
+  if (now >= stages.at(-1).end) { $('#liveIco').textContent = '🧡'; $('#liveTitle').textContent = 'Děkujeme, že jste byli s námi'; $('#liveSub').textContent = 'Byl to náš den — a jsme rádi, že jste u něj byli.'; $('#liveProgress').style.width = '100%'; return; }
+  const st = stages.find(x => now >= x.start && now < x.end);
+  if (st) {
+    $('#liveIco').textContent = st.ico; $('#liveTitle').textContent = st.title; $('#liveSub').textContent = st.next + ' · za ' + fmt(st.end - now);
+    $('#liveProgress').style.width = Math.min(100, Math.max(0, ((now - st.start) / (st.end - st.start)) * 100)) + '%';
+    const cards = all('.program .p'); if (cards[st.card]) cards[st.card].classList.add('current');
+  }
+}
+updateLive(); setInterval(updateLive, 30000);
+
+/* ---------- počasí ---------- */
+function weatherLabel(code) { if (code === 0) return ['☀️', 'Jasno']; if (code <= 3) return ['🌤️', 'Polojasno']; if (code <= 48) return ['🌫️', 'Mlha']; if (code <= 67) return ['🌦️', 'Déšť']; if (code <= 82) return ['🌧️', 'Přeháňky']; return ['⛈️', 'Bouřky']; }
+async function loadWeather() {
+  const wedding = new Date('2027-06-05T12:00:00+02:00'); const diff = (wedding - Date.now()) / 86400000;
+  if (diff > 16 || diff < -1) return;
+  try {
+    const u = 'https://api.open-meteo.com/v1/forecast?latitude=49.90526&longitude=15.73156&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max&timezone=Europe%2FPrague&forecast_days=16';
+    const j = await (await fetch(u)).json(); const i = j.daily.time.indexOf('2027-06-05'); if (i < 0) return;
+    const [ico, lab] = weatherLabel(j.daily.weather_code[i]);
+    const max = Math.round(j.daily.temperature_2m_max[i]), min = Math.round(j.daily.temperature_2m_min[i]), rain = Math.round(j.daily.precipitation_probability_max[i] || 0), wind = Math.round(j.daily.wind_speed_10m_max[i] || 0);
+    $('#weatherIco').textContent = ico; $('#weatherTitle').textContent = lab + ' · ' + max + ' °C';
+    $('#weatherText').textContent = 'Minimum ' + min + ' °C · déšť ' + rain + ' % · vítr do ' + wind + ' km/h';
+    let tip = 'Vypadá to příjemně — na večer jen lehkou vrstvu pro jistotu.';
+    if (rain >= 50) tip = 'Deštník nebo něco nepromokavého se může hodit.'; else if (min <= 13) tip = 'Na večer si vezměte něco přes ramena.'; else if (max >= 27) tip = 'Bude teplo — hodí se voda a něco lehkého.';
+    $('#weatherTip').textContent = tip;
+  } catch (e) { $('#weatherTitle').textContent = 'Předpověď se právě nenačetla'; $('#weatherText').textContent = 'Zkuste stránku později znovu.'; }
+}
+loadWeather();
+
+/* ---------- formuláře ---------- */
+async function sendForm(payload) {
+  const r = await fetch(EMAIL_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...payload, _template: 'table', _url: location.href }) });
+  let data = {}; try { data = await r.json(); } catch (e) {}
+  if (!r.ok || data.success === false) throw new Error(data.message || 'send failed');
+}
+$('#rsvpForm').addEventListener('submit', async e => {
+  e.preventDefault(); const form = e.currentTarget; if (!form.reportValidity()) return;
+  const f = new FormData(form), btn = form.querySelector('[type=submit]'), orig = btn.textContent;
+  btn.disabled = true; btn.textContent = 'Odesílám…';
+  try {
+    localStorage.setItem('roman-romca-rsvp', JSON.stringify(Object.fromEntries(f)));
+    await sendForm({ _subject: '💒 Nové potvrzení účasti – Roman & Romča', 'Typ formuláře': 'Potvrzení účasti', Jméno: f.get('name') || '-', Účast: f.get('attend') || '-', 'Počet osob': f.get('adults') || '-', 'Alergie / dieta / poznámka': f.get('note') || '-' });
+    toast('Děkujeme, potvrzení máme ❤️'); burst(); setTimeout(() => $('#rsvp').close(), 650);
+  } catch (err) { toast('Nepodařilo se odeslat. Zkuste to prosím znovu.'); }
+  finally { btn.disabled = false; btn.textContent = orig; }
+});
+try { const s = JSON.parse(localStorage.getItem('roman-romca-rsvp') || 'null'); if (s) Object.entries(s).forEach(([k, v]) => { if ($('#rsvpForm').elements[k]) $('#rsvpForm').elements[k].value = v; }); } catch (e) {}
+$('#songForm').addEventListener('submit', async e => {
+  e.preventDefault(); const form = e.currentTarget; if (!form.reportValidity()) return;
+  const f = new FormData(form), btn = form.querySelector('[type=submit]'), orig = btn.textContent;
+  btn.disabled = true; btn.textContent = 'Odesílám…';
+  try { await sendForm({ _subject: '🎵 Nový tip na písničku – Roman & Romča', 'Typ formuláře': 'Tip na písničku', Jméno: f.get('name') || '-', Písnička: f.get('song') || '-' }); toast('Tip na písničku odeslán 🎵'); form.reset(); setTimeout(() => $('#song').close(), 650); }
+  catch (err) { toast('Tip se nepodařilo odeslat. Zkuste to znovu.'); }
+  finally { btn.disabled = false; btn.textContent = orig; }
+});
+$('#calendarBtn').addEventListener('click', () => {
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Roman a Romca//Svatba//CS', 'BEGIN:VEVENT', 'UID:roman-romca-20270605@example.com', 'DTSTAMP:20261120T220000Z', 'DTSTART:20270605T110000Z', 'DTEND:20270606T020000Z', 'SUMMARY:Svatba Roman & Romča', 'LOCATION:Stodola Habrovka\\, Čejkovice 11\\, 538 21 Mladoňovice-Slatiňany', 'DESCRIPTION:Těšíme se na vás!', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'svatba-roman-romca-5-6-2027.ics';
+  document.body.appendChild(a); a.click(); a.remove(); toast('Kalendář stažen 📅');
+});
+
+/* ---------- mise ---------- */
+const missions = ['Vyfoť se s někým, koho dnes vidíš poprvé.', 'Přines novomanželům pití, aniž by si o něj řekli.', 'Roztoč na parketu alespoň tři lidi najednou.', 'Udělej fotku nejvtipnější taneční kreace.', 'Řekni Romanovi, že dnes vypadá skoro tak dobře jako Romča.', 'Najdi hosta, který přijel nejdál.', 'Vyfoť Chilli, pokud ji dnes potkáš.', 'Připij si s někým z druhé strany rodiny.', 'Zjisti, kdo zná Romču nejdéle.', 'Zjisti, kdo zná Romana nejdéle.', 'Nauč někoho svůj nejlepší taneční pohyb.', 'Udělej nenápadnou fotku novomanželů, když o tom nevědí.', 'Najdi nejbarevnější outfit večera.', 'Dej někomu kompliment, který nečeká.', 'Získej fotku s oběma novomanželi.', 'Vyfoť nejhezčí detail výzdoby.', 'Najdi člověka se stejným měsícem narození jako ty.', 'Přesvědč někoho, aby šel na parket.', 'Vymysli přípitek o pěti slovech.', 'Najdi hosta, který má nejlepší historku o Romanovi.', 'Najdi hosta, který má nejlepší historku o Romče.', 'Pošli do alba fotku, kterou budou chtít zarámovat.', 'Zatanči si alespoň s jedním člověkem mimo svůj stůl.', 'Najdi největšího jedlíka večera.', 'Vyfoť se u Stodoly Habrovka.', 'Najdi někoho, kdo už někdy spal ve stanu na svatbě.', 'Zjisti, kdo dnes přijel jako první.', 'Zjisti, kdo má nejdelší vztah.', 'Najdi pár, který se poznal nejpodivnějším způsobem.', 'Udělej fotku tří generací.', 'Najdi hosta s nejzajímavějším koníčkem.', 'Vyfoť nejhezčí západ slunce dne.', 'Řekni DJovi jednu písničku, která podle tebe zvedne parket.', 'Přiměj někoho udělat společnou selfie.', 'Najdi hosta, který dnes nejvíc tančí.', 'Zvedni skleničku s někým, koho jsi před svatbou neznal.', 'Udělej fotku bez pózování.', 'Najdi člověka, který umí říct „na zdraví“ ve třech jazycích.', 'Připomeň někomu, ať nahraje fotky do alba.', 'Najdi hosta, který je nejvíc podobný Romanovi.', 'Najdi hosta, který je nejvíc podobný Romče.', 'Zaznamenej moment, kdy se někdo směje úplně naplno.', 'Vymysli novomanželům název jejich budoucího roadtripu.', 'Zeptej se někoho, jakou radu by dal novomanželům.', 'Najdi největšího romantika večera.', 'Vyfoť nejlepší jídlo dne.', 'Dej novomanželům tajný palec nahoru z dálky.', 'Najdi někoho, kdo dnes řekl „já nebudu tancovat“ a dostaň ho na parket.', 'Udělej fotku, která vystihuje dnešní atmosféru.', 'Užij si jednu chvíli bez telefonu a jen se dívej kolem.'];
+function drawMission() { $('#missionText').textContent = missions[Math.floor(Math.random() * missions.length)]; }
+$('#missionBtn').addEventListener('click', () => { drawMission(); openDialog('mission'); });
+$('#missionAgain').addEventListener('click', drawMission);
+
+/* ---------- kvíz ---------- */
+const quizData = [
+  { q: '❤️ Kde se Roman a Romča potkali?', o: ['Přes společné kamarády', 'Na Tinderu', 'U baru ve tři ráno'], a: 1 },
+  { q: '🍔 Kdo toho sní víc?', o: ['Roman', 'Romča', 'Chilli, když se nikdo nedívá'], a: 1 },
+  { q: '🐶 Jak se jmenuje jejich pes?', o: ['Charlie', 'Chilli', 'Čenda'], a: 1 },
+  { q: '💍 Kde Roman požádal Romču o ruku?', o: ['Na dovolené u moře', 'Ve Stromovce', 'Doma při reklamě na Netflixu'], a: 1 },
+  { q: '📅 Kdo je větší plánovač?', o: ['Roman', 'Romča', 'Roman něco navrhne a Romča z toho udělá plán'], a: 1 },
+  { q: '🔥 Kdo je větší střela?', o: ['Roman', 'Romča', 'Po pár drincích se rozdíl maže'], a: 0 },
+  { q: '⏰ Kdo chodí častěji pozdě?', o: ['Roman', 'Romča', 'Oba tvrdí, že ten druhý'], a: 1 },
+  { q: '🔑 Kdo častěji hledá telefon, klíče nebo něco, co měl ještě před minutou v ruce?', o: ['Roman', 'Romča', 'Oba – jejich domácnost je permanentní pátrací akce'], a: 1 },
+  { q: '😴 Kdo usne dřív u filmu?', o: ['Roman', 'Romča', 'Chilli – a ten film ani nezačal sledovat'], a: 1 },
+  { q: '🍕 Kdo častěji řekne „nemám hlad“ a pak sní půlku jídla tomu druhému?', o: ['Roman', 'Romča', 'Oba – proto se radši objednává navíc'], a: 1 },
+];
+let qa = {};
+function renderQuiz() {
+  const body = $('#quizBody'); body.innerHTML = '';
+  quizData.forEach((x, i) => {
+    const d = document.createElement('div'); d.className = 'quiz-q';
+    d.innerHTML = '<b>' + (i + 1) + '. ' + x.q + '</b><div class="quiz-options">' + x.o.map((v, j) => '<button type="button" data-q="' + i + '" data-a="' + j + '">' + v + '</button>').join('') + '</div>';
+    body.appendChild(d);
+  });
+  all('.quiz-options button', body).forEach(b => b.addEventListener('click', () => {
+    qa[+b.dataset.q] = +b.dataset.a;
+    b.parentElement.querySelectorAll('button').forEach(x => x.classList.remove('chosen')); b.classList.add('chosen');
+  }));
+}
+renderQuiz();
+$('#quizFinish').addEventListener('click', () => {
+  const score = quizData.reduce((n, x, i) => n + (qa[i] === x.a), 0), box = $('#quizScore');
+  box.style.display = 'block';
+  const msg = score <= 3 ? 'Přiznej se, přišel jsi hlavně na hostinu. 😄' : score <= 6 ? 'Pozvánku sis zasloužil.' : score <= 9 ? 'Skoro člen rodiny.' : 'Tohle už je podezřelé. Víš toho až moc. 😄';
+  box.innerHTML = '<b>' + score + ' / ' + quizData.length + '</b>' + msg;
+  box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  if (score >= 7) burst();
+});
+$('#quizReset').addEventListener('click', () => { qa = {}; $('#quizScore').style.display = 'none'; renderQuiz(); });
+</script>
+</body>
+</html>
