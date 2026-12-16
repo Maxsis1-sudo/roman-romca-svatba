@@ -176,7 +176,7 @@ html.ready .hero-copy>*{animation-play-state:running}
 .bubble{animation:bub 1.5s ease forwards}
 @keyframes bub{0%{opacity:0;translate:0 8px}12%{opacity:1;translate:0 0}80%{opacity:1}100%{opacity:0;translate:0 -10px}}
 .tint{position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(180deg,#ffb36b55,#ff9d4a22 60%,#ffd9a000)}
-.stage::after{content:"";position:absolute;z-index:4;left:0;right:0;bottom:0;height:260px;pointer-events:none;background:linear-gradient(#fbf6ec00 0,#fbf6ecd9 50%,#fbf6ecf2 100%)}
+.stage::after{transition:opacity .4s;opacity:0;content:"";position:absolute;z-index:4;left:0;right:0;bottom:0;height:260px;pointer-events:none;background:linear-gradient(#fbf6ec00 0,#fbf6ecd9 50%,#fbf6ecf2 100%)}
 .story-cap{position:absolute;z-index:5;left:0;right:0;bottom:calc(34px + var(--safe-b));text-align:center;padding:0 58px;pointer-events:none}
 .story-cap .k{display:inline-block;background:#fffdf7ee;border:1px solid var(--line);color:var(--poppy);border-radius:999px;padding:5px 12px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .story-cap h2{margin:10px auto 0;max-width:640px;font:600 clamp(28px,7.4vw,46px)/1.08 var(--serif);color:var(--ink);text-shadow:0 1px 0 #fff9,0 0 18px #fffc,0 0 34px #fff9;transition:opacity .3s,transform .3s;text-wrap:balance}
@@ -397,6 +397,8 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
 .seal svg{width:100%;height:100%;display:block}
 @keyframes sealwob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 .env.open .seal{animation:none}
+
+.stage.capon::after{opacity:1}.story-cap.off .k,.story-cap.off h2{visibility:hidden}
 </style>
 </head>
 <body>
@@ -533,7 +535,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
 <main>
 <section class="story" id="cesta" aria-label="Animovaný příběh: Romča a Roman jdou každý svou cestou ke kostelu">
   <div class="stage" id="stage">
-    <div class="story-cap"><span class="k" id="capK">Naše cesta</span><h2 id="capT">Dva lidi. Jedna cesta.</h2>
+    <div class="story-cap off"><span class="k" id="capK"></span><h2 id="capT"></h2>
       <button class="btn cap-cta" id="capCta" type="button" data-open="rsvp">✉️ Budu u toho</button></div>
     <div id="world"><svg id="bg" viewBox="0 0 1000 3060" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
   <defs>
@@ -1389,14 +1391,7 @@ document.addEventListener('click', e => {
   }
 
   const caps = [
-    [0, 'Naše cesta', 'Dva lidi. Jedna cesta.'],
-    [.05, 'Kdysi dávno', 'Každý z nás šel dlouho po svém.'],
-    [.15, 'Přes louky a kolem rybníka', 'Někdy rovně, někdy pěknou oklikou.'],
-    [.27, 'Cestou', 'Pak se k nám přidala Chilli. 🐾'],
-    [.41, 'Krok za krokem', 'A byli jsme si pořád blíž.'],
-    [.55, 'Až jednou', 'Zjistili jsme, že jdeme stejným směrem.'],
-    [.7, 'A tak', 'Jsme se chytili za ruce.'],
-    [.8, 'Dál už jen spolu', 'Ruku v ruce dovnitř.'],
+    [0, '', ''],
     [.93, '5. 6. 2027 · 13:00', 'A tam si řekneme ANO 💍'],
   ];
   let capIdx = -1, married = false, nL = 0, nR = 0;
@@ -1487,7 +1482,7 @@ document.addEventListener('click', e => {
     let i = 0; for (let j = 0; j < caps.length; j++) if (p >= caps[j][0]) i = j;
     if (i !== capIdx) {
       capIdx = i; capT.classList.add('swap');
-      setTimeout(() => { capK.textContent = caps[capIdx][1]; capT.textContent = caps[capIdx][2]; capT.classList.remove('swap'); }, 170);
+      setTimeout(() => { capK.textContent = caps[capIdx][1]; capT.textContent = caps[capIdx][2]; capT.classList.remove('swap'); const on = !!caps[capIdx][2]; $('.story-cap').classList.toggle('off', !on); stage.classList.toggle('capon', on); }, 170);
     }
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
