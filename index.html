@@ -176,17 +176,17 @@ html.ready .hero-copy>*{animation-play-state:running}
 .bubble{animation:bub 1.5s ease forwards}
 @keyframes bub{0%{opacity:0;translate:0 8px}12%{opacity:1;translate:0 0}80%{opacity:1}100%{opacity:0;translate:0 -10px}}
 .tint{position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(180deg,#ffb36b55,#ff9d4a22 60%,#ffd9a000)}
-.stage::after{content:"";position:absolute;z-index:4;left:0;right:0;top:0;height:250px;pointer-events:none;background:linear-gradient(#fbf6ecf2 0,#fbf6ecd6 48%,#fbf6ec00)}
-.story-cap{position:absolute;z-index:5;left:0;right:0;top:calc(18px + var(--safe-t));text-align:center;padding:0 58px;pointer-events:none}
+.stage::after{content:"";position:absolute;z-index:4;left:0;right:0;bottom:0;height:260px;pointer-events:none;background:linear-gradient(#fbf6ec00 0,#fbf6ecd9 50%,#fbf6ecf2 100%)}
+.story-cap{position:absolute;z-index:5;left:0;right:0;bottom:calc(34px + var(--safe-b));text-align:center;padding:0 58px;pointer-events:none}
 .story-cap .k{display:inline-block;background:#fffdf7ee;border:1px solid var(--line);color:var(--poppy);border-radius:999px;padding:5px 12px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .story-cap h2{margin:10px auto 0;max-width:640px;font:600 clamp(28px,7.4vw,46px)/1.08 var(--serif);color:var(--ink);text-shadow:0 1px 0 #fff9,0 0 18px #fffc,0 0 34px #fff9;transition:opacity .3s,transform .3s;text-wrap:balance}
 .story-cap h2.swap{opacity:0;transform:translateY(8px)}
 .cap-cta{pointer-events:auto;margin-top:14px;opacity:0;transform:translateY(8px) scale(.95);transition:opacity .4s,transform .4s;visibility:hidden}
 .cap-cta.show{opacity:1;transform:none;visibility:visible}
-.story-progress{position:absolute;z-index:5;left:50%;bottom:calc(14px + var(--safe-b));transform:translateX(-50%);width:min(220px,56vw);height:5px;background:#fffdf7aa;border-radius:9px;overflow:hidden}
+.story-progress{position:absolute;z-index:5;left:50%;top:calc(10px + var(--safe-t));transform:translateX(-50%);width:min(220px,56vw);height:5px;background:#fffdf7aa;border-radius:9px;overflow:hidden}
 .story-progress i{display:block;height:100%;width:0;background:var(--poppy);border-radius:9px}
-.story-hint{position:absolute;z-index:5;left:50%;bottom:calc(34px + var(--safe-b));transform:translateX(-50%);padding:8px 16px;border-radius:999px;background:#fffdf7ee;border:1px solid var(--line);font:700 20px var(--hand);color:var(--meadow-d);white-space:nowrap;transition:opacity .4s;animation:nudge 1.6s ease-in-out infinite}
-@keyframes nudge{0%,100%{margin-bottom:0}50%{margin-bottom:8px}}
+.story-hint{position:absolute;z-index:5;left:50%;top:calc(66px + var(--safe-t));transform:translateX(-50%);padding:8px 16px;border-radius:999px;background:#fffdf7ee;border:1px solid var(--line);font:700 20px var(--hand);color:var(--meadow-d);white-space:nowrap;transition:opacity .4s;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{margin-top:0}50%{margin-top:8px}}
 
 /* ===== ODPOČET ===== */
 .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px}
@@ -346,7 +346,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
   .section{padding:54px 0}
   .nav{display:none}
   .tabbar{display:grid}
-  .story-cap{top:calc(64px + var(--safe-t))}
+  .story-cap{bottom:calc(30px + var(--safe-b))}
   .program:before,.program .fill{left:22px}
   .p,.p:nth-of-type(even),.p:nth-of-type(odd){width:auto;justify-self:stretch;margin-left:48px}
   .p:nth-of-type(odd):after,.p:nth-of-type(even):after{left:-34px;right:auto}
@@ -376,7 +376,27 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
   [data-reveal],.hero-copy>*{opacity:1;transform:none}
 }
 
-@media(min-width:761px){.story-cap{top:calc(70px + var(--safe-t))}.stage::after{height:290px}}
+@media(min-width:761px){.story-cap{bottom:44px}.stage::after{height:280px}}
+
+/* ===== OBÁLKA – vylepšení ===== */
+#intro{background:radial-gradient(circle at 50% 34%,#fffaf0 0,#f9ead2 55%,#efd9bc 100%)}
+.intro-bg{position:absolute;inset:0;pointer-events:none}
+.intro-bg i{position:absolute;bottom:-20px;width:14px;height:14px;background:#f1a99d;border-radius:50% 0 50% 50%;opacity:0;animation:rise 9s linear infinite}
+.intro-bg i:nth-child(1){left:8%;animation-delay:0s}.intro-bg i:nth-child(2){left:22%;animation-delay:2.2s;background:#f6d38a}.intro-bg i:nth-child(3){left:36%;animation-delay:5s}
+.intro-bg i:nth-child(4){left:50%;animation-delay:1.2s;background:#fff}.intro-bg i:nth-child(5){left:64%;animation-delay:6.5s;background:#f6d38a}.intro-bg i:nth-child(6){left:77%;animation-delay:3.4s}
+.intro-bg i:nth-child(7){left:90%;animation-delay:7.6s;background:#fff}.intro-bg i:nth-child(8){left:44%;animation-delay:4.2s;background:#a9c3e6}
+@keyframes rise{0%{opacity:0;transform:translateY(0) rotate(0)}10%{opacity:.8}90%{opacity:.5}100%{opacity:0;transform:translateY(-105vh) translateX(40px) rotate(260deg)}}
+.env-wrap{position:relative;z-index:1}
+.env-back{background:linear-gradient(#e6d0ac,#d8bf98)}
+.env-front{background:linear-gradient(#f8ead2,#ecd7b4)}
+.env-front:after{background:linear-gradient(115deg,#0000 49.6%,#b99a7044 50%,#0000 50.4%),linear-gradient(245deg,#0000 49.6%,#b99a7044 50%,#0000 50.4%),repeating-linear-gradient(0deg,#0000 0 3px,#ffffff10 3px 4px)}
+.env-flap{background:linear-gradient(#f4e4c6,#e6cda4);filter:drop-shadow(0 3px 3px #6b4a2a22)}
+.env-letter{background:#fffdf7 repeating-linear-gradient(0deg,#0000 0 27px,#f1e8d6 27px 28px);outline:1px solid #eadfc8;outline-offset:-6px}
+.env-sprig{display:block;width:96px;height:15px;margin:8px auto 0}
+.seal{width:92px;height:92px;margin:-46px 0 0 -46px;padding:0;background:radial-gradient(circle at 34% 28%,#f28c7d 0,#d6483a 45%,#a82d24 100%);border-radius:50% 46% 52% 48%/48% 52% 46% 50%;box-shadow:0 8px 18px #7a1e1788,inset 0 0 0 5px #c2453a,inset 0 2px 6px #ffffff55,inset 0 -4px 8px #6a141033;animation:sealpulse 2.2s ease-in-out infinite,sealwob 5s ease-in-out infinite}
+.seal svg{width:100%;height:100%;display:block}
+@keyframes sealwob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.env.open .seal{animation:none}
 </style>
 </head>
 <body>
@@ -401,15 +421,24 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
 
 <!-- ===== OBÁLKA ===== -->
 <div id="intro" role="dialog" aria-label="Pozvánka na svatbu">
+  <div class="intro-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="env-wrap">
     <div class="env-for" id="envFor"></div>
     <div class="env-title">Máte poštu</div>
     <div class="env" id="env">
       <div class="env-back"></div>
-      <div class="env-letter"><div><small>Pozvánka na svatbu</small><b>Roman <i>&</i> Romča</b><span>5. 6. 2027</span></div></div>
+      <div class="env-letter"><div><small>Pozvánka na svatbu</small><b>Roman <i>&amp;</i> Romča</b><span>5. 6. 2027</span>
+        <svg class="env-sprig" viewBox="0 0 120 18" aria-hidden="true"><path d="M4 9 Q60 0 116 9" stroke="#9ab97a" stroke-width="1.5" fill="none"/><use href="#poppy" x="22" y="1" width="14" height="14"/><use href="#daisy" x="53" y="-1" width="16" height="16"/><use href="#corn" x="86" y="1" width="14" height="14"/></svg></div></div>
       <div class="env-front"></div>
       <div class="env-flap"></div>
-      <button class="seal" id="seal" type="button" aria-label="Otevřít pozvánku">R<i>&</i>R</button>
+      <button class="seal" id="seal" type="button" aria-label="Otevřít pozvánku">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="sealArc" d="M50 50 m-35 0 a35 35 0 1 1 70 0 a35 35 0 1 1 -70 0"/></defs>
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#f3b3a8" stroke-width="1.2" stroke-dasharray="1.5 3.5" stroke-linecap="round" opacity=".8"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#f3b3a8" stroke-width="1" opacity=".6"/>
+          <text x="50" y="61" text-anchor="middle" style="paint-order:stroke;stroke:#8f2a21;stroke-width:1.2px"><tspan font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="36" fill="#fff6ee">R</tspan><tspan font-family="Caveat,cursive" font-weight="700" font-size="30" fill="#ffd9d0" dx="1" dy="-1">&amp;</tspan><tspan font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="36" fill="#fff6ee" dx="1" dy="1">R</tspan></text>
+        </svg>
+      </button>
     </div>
     <div class="env-hint">ťukněte na pečeť</div>
     <label class="snd-pick"><input type="checkbox" id="sndPick" /> 🔔 se zvukem zvonů</label>
@@ -801,18 +830,18 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1.2)}
   <!-- CHILLI -->
   <g id="dog" data-say="Haf!"><g class="char">
     <ellipse cx="2" cy="0" rx="22" ry="4" fill="#4e6b37" opacity=".3"/>
-    <path class="tail" d="M20 -20 q10 -6 9 -18" stroke="#b9793f" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <g class="dl1"><rect x="-13" y="-13" width="5.5" height="13" rx="2.7" fill="#a86a34"/></g>
-    <g class="dl2"><rect x="12" y="-13" width="5.5" height="13" rx="2.7" fill="#a86a34"/></g>
-    <g class="dl3"><rect x="-7" y="-13" width="5.5" height="13" rx="2.7" fill="#b9793f"/></g>
-    <g class="dl4"><rect x="17" y="-13" width="5.5" height="13" rx="2.7" fill="#b9793f"/></g>
-    <ellipse cx="4" cy="-19" rx="20" ry="10" fill="#c98a4b"/>
-    <ellipse cx="-4" cy="-15" rx="8" ry="5.5" fill="#f4e3cc"/>
+    <path class="tail" d="M20 -20 q10 -6 9 -18" stroke="#fbf8f1" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <g class="dl1"><rect x="-13" y="-13" width="5.5" height="13" rx="2.7" fill="#efe9dc"/></g>
+    <g class="dl2"><rect x="12" y="-13" width="5.5" height="13" rx="2.7" fill="#efe9dc"/></g>
+    <g class="dl3"><rect x="-7" y="-13" width="5.5" height="13" rx="2.7" fill="#fbf8f1"/></g>
+    <g class="dl4"><rect x="17" y="-13" width="5.5" height="13" rx="2.7" fill="#fbf8f1"/></g>
+    <ellipse cx="4" cy="-19" rx="20" ry="10" fill="#fffdf8" stroke="#e6dccb" stroke-width="1.2"/>
+    <ellipse cx="10" cy="-22" rx="6" ry="3.5" fill="#f1e8d8"/>
     <path d="M-12 -21 q-2 5 -9 4" stroke="#d6483a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-    <circle cx="-18" cy="-29" r="10" fill="#c98a4b"/><ellipse cx="-27" cy="-25.5" rx="6.5" ry="5" fill="#f4e3cc"/>
+    <circle cx="-18" cy="-29" r="10" fill="#fffdf8" stroke="#e6dccb" stroke-width="1.2"/><ellipse cx="-27" cy="-25.5" rx="6.5" ry="5" fill="#f1e8d8"/>
     <circle cx="-32.5" cy="-27" r="2.2" fill="#2b211c"/><circle cx="-21" cy="-32" r="1.7" fill="#2b211c"/>
     <path d="M-28 -22 q2 3 5 1" stroke="#2b211c" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-    <path d="M-13 -37 q8 -3 6 10 q-5 2 -8 -3z" fill="#8f5a2c"/>
+    <path d="M-13 -37 q8 -3 6 10 q-5 2 -8 -3z" fill="#e3d8c3" stroke="#d3c6ad" stroke-width=".8"/>
   </g></g>
 
   <!-- ROMČA -->
@@ -1419,7 +1448,7 @@ document.addEventListener('click', e => {
     const phase = walk * lenL * .075 + enter * 18;
 
     // kamera sleduje postavičky
-    const camY = Math.max(0, Math.min(pl.y - S.vh * (S.vh < 1200 ? .68 : .6), H - S.vh * .7));
+    const camY = Math.max(0, Math.min(pl.y - S.vh * .48, H - S.vh * .7));
     world.style.transform = `translate3d(0,${(-camY * S.sc).toFixed(1)}px,0)`;
     if (camY < 900) far.setAttribute('transform', `translate(0 ${(camY * .3).toFixed(1)})`);
     tint.style.opacity = (clamp((p - .55) / .4) * .5).toFixed(2);
